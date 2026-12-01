@@ -1,5 +1,357 @@
-<!doctype html>
-<html><head><meta charset="utf-8"><title>TriCode Innovators</title></head>
-<body><h1>TriCode Innovators</h1>
-<p>NumBlazer — <a href="/num-blazer-privacy-policy/">Privacy policy</a></p>
-</body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – NumBlazer</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --brand-purple: #7C3AED;
+      --brand-orange: #F97316;
+      --bg: #0F0A1E;
+      --surface: #1A1033;
+      --surface2: #241848;
+      --text: #EDE9FE;
+      --muted: #A78BFA;
+      --border: #3B1F6A;
+      --accent: #C4B5FD;
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      min-height: 100vh;
+    }
+    header {
+      background: linear-gradient(135deg, #1e0a3c 0%, #3b0f6e 50%, #1a1033 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 56px 24px 48px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    header::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 70% 60% at 50% 0%, rgba(124,58,237,.35) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+    .logo-icon {
+      width: 56px; height: 56px;
+      background: linear-gradient(135deg, var(--brand-purple), var(--brand-orange));
+      border-radius: 16px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 28px;
+      box-shadow: 0 0 24px rgba(124,58,237,.5);
+    }
+    .logo-text {
+      font-size: 32px;
+      font-weight: 800;
+      background: linear-gradient(90deg, #C4B5FD, var(--brand-orange));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      letter-spacing: -0.5px;
+    }
+    header h1 {
+      font-size: 42px;
+      font-weight: 900;
+      letter-spacing: -1px;
+      background: linear-gradient(135deg, #fff 30%, var(--accent));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 12px;
+    }
+    header p { color: var(--muted); font-size: 15px; max-width: 480px; margin: 0 auto; }
+    .badge {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 6px 18px;
+      background: rgba(124,58,237,.25);
+      border: 1px solid rgba(196,181,253,.3);
+      border-radius: 99px;
+      font-size: 13px;
+      color: var(--accent);
+      letter-spacing: .5px;
+    }
+    .wrapper { max-width: 860px; margin: 0 auto; padding: 0 24px 80px; }
+    .toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 32px;
+      margin: 48px 0 40px;
+    }
+    .toc h2 {
+      font-size: 14px; font-weight: 700;
+      text-transform: uppercase; letter-spacing: 1.5px;
+      color: var(--muted); margin-bottom: 16px;
+    }
+    .toc ol {
+      padding-left: 20px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px 24px;
+    }
+    .toc a { color: var(--accent); text-decoration: none; font-size: 14.5px; transition: color .2s; }
+    .toc a:hover { color: #fff; }
+    @media (max-width: 540px) { .toc ol { grid-template-columns: 1fr; } }
+    section { margin-bottom: 44px; scroll-margin-top: 24px; }
+    section h2 {
+      display: flex; align-items: center; gap: 12px;
+      font-size: 22px; font-weight: 800; color: #fff;
+      margin-bottom: 16px; padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    .icon {
+      width: 36px; height: 36px; border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 18px; flex-shrink: 0;
+    }
+    .icon-purple { background: rgba(124,58,237,.25); }
+    .icon-orange { background: rgba(249,115,22,.2); }
+    .icon-blue   { background: rgba(59,130,246,.2); }
+    .icon-green  { background: rgba(34,197,94,.2); }
+    .icon-pink   { background: rgba(236,72,153,.2); }
+    .icon-red    { background: rgba(239,68,68,.2); }
+    p { color: #d1c4fd; margin-bottom: 14px; font-size: 15.5px; }
+    p:last-child { margin-bottom: 0; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 20px 24px; margin-bottom: 12px;
+    }
+    .card h3 { font-size: 15px; font-weight: 700; color: var(--accent); margin-bottom: 6px; }
+    .card p { font-size: 14.5px; margin-bottom: 0; }
+    ul, ol { padding-left: 22px; margin-bottom: 14px; color: #d1c4fd; font-size: 15.5px; }
+    li { margin-bottom: 7px; }
+    .highlight {
+      background: rgba(124,58,237,.15);
+      border-left: 3px solid var(--brand-purple);
+      border-radius: 0 10px 10px 0;
+      padding: 16px 20px; margin: 20px 0;
+      font-size: 15px; color: var(--accent);
+    }
+    .highlight.orange {
+      background: rgba(249,115,22,.12);
+      border-color: var(--brand-orange);
+      color: #fdba74;
+    }
+    .contact-box {
+      background: linear-gradient(135deg, var(--surface2), var(--surface));
+      border: 1px solid var(--border);
+      border-radius: 16px; padding: 32px; text-align: center;
+    }
+    .contact-box h2 { justify-content: center; border: none; padding: 0; margin-bottom: 12px; }
+    .contact-box p { max-width: 520px; margin: 0 auto 20px; }
+    .email-btn {
+      display: inline-block; padding: 12px 32px;
+      background: linear-gradient(135deg, var(--brand-purple), #9333ea);
+      color: #fff; border-radius: 99px; text-decoration: none;
+      font-weight: 700; font-size: 15px;
+      box-shadow: 0 0 24px rgba(124,58,237,.4);
+      transition: opacity .2s, transform .2s;
+    }
+    .email-btn:hover { opacity: .9; transform: translateY(-1px); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 24px; text-align: center;
+      color: #6d5baa; font-size: 13px;
+    }
+    footer strong { color: var(--muted); }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <div class="logo-icon">&#x1F522;</div>
+    <span class="logo-text">NumBlazer</span>
+  </div>
+  <h1>Privacy Policy</h1>
+  <p>We are committed to protecting your privacy and being transparent about how we handle your data.</p>
+  <div class="badge">Last updated: August 3, 2026</div>
+</header>
+
+<div class="wrapper">
+
+  <nav class="toc">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#data-collected">Data We Collect</a></li>
+      <li><a href="#firebase">Firebase &amp; Analytics</a></li>
+      <li><a href="#local-storage">Local Storage</a></li>
+      <li><a href="#purchases">In-App Purchases</a></li>
+      <li><a href="#children">Children's Privacy</a></li>
+      <li><a href="#third-party">Third-Party Services</a></li>
+      <li><a href="#data-sharing">Data Sharing</a></li>
+      <li><a href="#security">Data Security</a></li>
+      <li><a href="#rights">Your Rights</a></li>
+      <li><a href="#changes">Policy Changes</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ol>
+  </nav>
+
+  <section id="overview">
+    <h2><span class="icon icon-purple">&#x1F4CB;</span> 1. Overview</h2>
+    <p>NumBlazer ("we", "our", or "us") is a math education game published on the Google Play Store under the package name <strong>com.num.blazer.game</strong>. This Privacy Policy explains what information we collect, why we collect it, and how it is used when you use our mobile application.</p>
+    <p>By downloading or using NumBlazer, you agree to the terms described in this policy. If you do not agree, please discontinue use of the app immediately.</p>
+    <div class="highlight">NumBlazer is designed primarily as an offline math game. We do not require account registration, and the vast majority of your data never leaves your device.</div>
+  </section>
+
+  <section id="data-collected">
+    <h2><span class="icon icon-orange">&#x1F4CA;</span> 2. Data We Collect</h2>
+    <p>We collect the minimum data necessary to provide and improve the NumBlazer experience.</p>
+    <div class="card">
+      <h3>Automatically Collected Data (via Firebase)</h3>
+      <p>Device type, operating system version, app version, session duration, feature usage events, and crash/error reports. This data is anonymized and aggregated.</p>
+    </div>
+    <div class="card">
+      <h3>Locally Stored Data (on your device)</h3>
+      <p>Game progress, level scores, star ratings, unlocked achievements, daily challenge history, sound/music preferences, and selected game settings. <strong>This data never leaves your device.</strong></p>
+    </div>
+    <div class="card">
+      <h3>Purchase Data (if applicable)</h3>
+      <p>Transaction status (purchased/not purchased) and subscription product ID, stored locally via SharedPreferences. Actual payment processing is handled entirely by Google Play.</p>
+    </div>
+    <div class="card">
+      <h3>Data We Do NOT Collect</h3>
+      <p>We do not collect your name, email address, phone number, location, contacts, camera input, microphone input, or any personally identifiable information.</p>
+    </div>
+  </section>
+
+  <section id="firebase">
+    <h2><span class="icon icon-blue">&#x1F525;</span> 3. Firebase &amp; Analytics</h2>
+    <p>NumBlazer uses <strong>Google Firebase</strong> services, which may include Firebase Analytics and Firebase Crashlytics. These services help us understand how the app is used and identify technical issues so we can improve the experience.</p>
+    <ul>
+      <li><strong>Firebase Analytics</strong> – Collects aggregated, anonymized usage events (e.g., which game modes are played, session length). No personally identifiable data is included.</li>
+      <li><strong>Firebase Crashlytics</strong> – Automatically captures crash reports including device model, OS version, and stack traces when the app crashes. This helps us fix bugs quickly.</li>
+    </ul>
+    <p>Firebase data is processed by Google LLC in accordance with Google's Privacy Policy: <a href="https://policies.google.com/privacy" style="color: var(--accent);" target="_blank" rel="noopener">https://policies.google.com/privacy</a></p>
+    <div class="highlight">You can opt out of Firebase Analytics data collection through your device's system settings under <em>Privacy &rarr; Ads &rarr; Opt out of Ads Personalization</em>.</div>
+  </section>
+
+  <section id="local-storage">
+    <h2><span class="icon icon-green">&#x1F4BE;</span> 4. Local Storage</h2>
+    <p>NumBlazer stores all game progress data <strong>locally on your device</strong> using industry-standard storage mechanisms:</p>
+    <ul>
+      <li><strong>Hive</strong> – A lightweight, fast key-value database used to store level completion data, star ratings, and progression state.</li>
+      <li><strong>SharedPreferences</strong> – Used to store app preferences such as sound settings, music volume, and purchase status.</li>
+    </ul>
+    <p>This data is not transmitted to any server. If you uninstall the app, all locally stored data is permanently deleted from your device.</p>
+  </section>
+
+  <section id="purchases">
+    <h2><span class="icon icon-orange">&#x1F4B3;</span> 5. In-App Purchases</h2>
+    <p>NumBlazer may offer optional in-app purchases (such as a subscription for premium features) processed through the <strong>Google Play Billing</strong> system.</p>
+    <ul>
+      <li>All payment transactions are handled exclusively by Google Play. We never receive, store, or process your payment card information.</li>
+      <li>Purchase status (whether a subscription is active) is stored locally on your device.</li>
+      <li>Google Play's privacy policy governs all billing data: <a href="https://play.google.com/about/play-terms/" style="color: var(--accent);" target="_blank" rel="noopener">play.google.com/about/play-terms</a></li>
+    </ul>
+    <div class="highlight orange">In-app purchases are entirely optional. All core educational game content in NumBlazer is accessible without making any purchase.</div>
+  </section>
+
+  <section id="children">
+    <h2><span class="icon icon-pink">&#x1F476;</span> 6. Children's Privacy</h2>
+    <p>NumBlazer is an educational math game suitable for children. We take children's privacy very seriously and comply with applicable laws including the <strong>Children's Online Privacy Protection Act (COPPA)</strong> and <strong>Google Play's Families Policy</strong>.</p>
+    <ul>
+      <li>We do not knowingly collect any personally identifiable information from children under the age of 13.</li>
+      <li>The app does not include social features, user-generated content, chat, or any mechanism for children to share personal information.</li>
+      <li>The app does not display behaviorally targeted advertising.</li>
+      <li>Any analytics data collected is non-personally identifiable and aggregated.</li>
+    </ul>
+    <p>If you are a parent or guardian and believe that your child has inadvertently provided us with personal information, please contact us immediately at the email address below and we will take steps to delete such information.</p>
+  </section>
+
+  <section id="third-party">
+    <h2><span class="icon icon-blue">&#x1F517;</span> 7. Third-Party Services</h2>
+    <p>NumBlazer integrates the following third-party services. Each has its own privacy policy:</p>
+    <div class="card">
+      <h3>Google Firebase (Google LLC)</h3>
+      <p>Analytics, Crashlytics. <a href="https://firebase.google.com/support/privacy" style="color: var(--accent);" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></p>
+    </div>
+    <div class="card">
+      <h3>Google Play Billing (Google LLC)</h3>
+      <p>In-app purchase processing. <a href="https://policies.google.com/privacy" style="color: var(--accent);" target="_blank" rel="noopener">policies.google.com/privacy</a></p>
+    </div>
+    <div class="card">
+      <h3>audioplayers (Open Source)</h3>
+      <p>Used for playing background music and sound effects — operates entirely locally on-device, no data transmitted.</p>
+    </div>
+    <p>We are not responsible for the privacy practices of these third-party services and encourage you to review their policies independently.</p>
+  </section>
+
+  <section id="data-sharing">
+    <h2><span class="icon icon-red">&#x1F6AB;</span> 8. Data Sharing</h2>
+    <p>We do <strong>not</strong> sell, trade, rent, or share your personal information with third parties for their own commercial purposes. Data may only be shared in the following limited circumstances:</p>
+    <ul>
+      <li><strong>Service Providers</strong> – Firebase (Google) as described above, solely to provide the services outlined in this policy.</li>
+      <li><strong>Legal Requirements</strong> – If required by law, court order, or governmental authority.</li>
+      <li><strong>Business Transfer</strong> – In the event of a merger, acquisition, or asset sale, your data would be transferred with appropriate notice.</li>
+    </ul>
+  </section>
+
+  <section id="security">
+    <h2><span class="icon icon-green">&#x1F512;</span> 9. Data Security</h2>
+    <p>We implement appropriate technical and organizational measures to protect the information we process against unauthorized access, loss, or disclosure.</p>
+    <ul>
+      <li>Game progress data is stored locally using platform-native secure storage mechanisms.</li>
+      <li>All Firebase data transmissions use encrypted HTTPS connections.</li>
+      <li>We do not store financial or payment information of any kind.</li>
+    </ul>
+    <p>While we strive to use commercially acceptable means to protect your data, no method of electronic storage or internet transmission is 100% secure. We cannot guarantee absolute security.</p>
+  </section>
+
+  <section id="rights">
+    <h2><span class="icon icon-purple">&#x2696;&#xFE0F;</span> 10. Your Rights</h2>
+    <p>Depending on your location, you may have the following rights regarding your data:</p>
+    <ul>
+      <li><strong>Access</strong> – Request information about data we hold about you.</li>
+      <li><strong>Deletion</strong> – Request deletion of your data. Since game progress is stored locally, you can delete it by uninstalling the app.</li>
+      <li><strong>Opt-Out of Analytics</strong> – Disable Firebase Analytics via your device's ad settings.</li>
+      <li><strong>Data Portability</strong> – Request a copy of any personal data we hold (note: most data is stored on-device and not accessible to us).</li>
+    </ul>
+    <p>To exercise any of these rights, contact us at the email address below.</p>
+  </section>
+
+  <section id="changes">
+    <h2><span class="icon icon-orange">&#x1F504;</span> 11. Policy Changes</h2>
+    <p>We may update this Privacy Policy from time to time to reflect changes in the app, our practices, or applicable laws. When we do, we will:</p>
+    <ul>
+      <li>Update the "Last updated" date at the top of this page.</li>
+      <li>Notify users through the Play Store app listing or an in-app notification for significant changes.</li>
+    </ul>
+    <p>We encourage you to review this policy periodically. Continued use of NumBlazer after changes are posted constitutes your acceptance of the updated policy.</p>
+  </section>
+
+  <section id="contact">
+    <div class="contact-box">
+      <h2><span class="icon icon-purple">&#x2709;&#xFE0F;</span> 12. Contact Us</h2>
+      <p>If you have any questions, concerns, or requests regarding this Privacy Policy or the way NumBlazer handles your data, please don't hesitate to reach out.</p>
+      <a href="mailto:privacy@numblazer.com" class="email-btn">&#x1F4E7; privacy@numblazer.com</a>
+      <p style="margin-top: 20px; font-size: 14px; color: var(--muted);">We aim to respond to all privacy-related inquiries within 72 hours.</p>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <p><strong>NumBlazer</strong> &nbsp;&bull;&nbsp; Package: com.num.blazer.game</p>
+  <p style="margin-top: 6px;">&copy; 2026 NumBlazer. All rights reserved.</p>
+  <p style="margin-top: 6px;">This privacy policy is effective as of <strong>August 3, 2026</strong>.</p>
+</footer>
+
+</body>
+</html>
